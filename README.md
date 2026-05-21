@@ -1,4 +1,5 @@
-# kpilot-ai
+# kpilot-ai <img src="./images/Designer.png" width="48" />
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/Python-3.6+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
