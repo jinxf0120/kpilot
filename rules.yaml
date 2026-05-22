@@ -1,3 +1,4 @@
+#rules
 execution_policy:
   auto_execute: false
   require_user_confirmation: true
