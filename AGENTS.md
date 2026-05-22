@@ -1,5 +1,5 @@
 # AGENTS.md
-
+---
 ## Repo Purpose
 
 Specification and step-by-step implementation guide for a **Browser Extension + Backend Service** that operates Kubernetes clusters via natural language. No application code exists yet — the repo contains design docs, prompts, and implementation steps.
