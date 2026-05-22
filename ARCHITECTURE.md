@@ -68,3 +68,4 @@ All Kubernetes commands follow a strict two-phase model:
 - Only then is the command executed
 
 Automatic execution is **strictly forbidden**
+---
