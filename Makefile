@@ -5,6 +5,7 @@ KUBECTL ?= kubectl
 HELM ?= helm
 NAMESPACE ?= default
 RELEASE ?= kpilot-ai
+
 HTTP_PROXY ?=
 HTTPS_PROXY ?=
 NO_PROXY ?=
